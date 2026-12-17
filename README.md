@@ -1,6 +1,6 @@
 # File Hash Validator
 
-A simple, offline macOS command-line tool for calculating SHA-256 hashes of local files.
+A simple, offline command-line tool for calculating SHA-256 hashes of local files.
 
 ## Features
 
@@ -25,7 +25,7 @@ A simple, offline macOS command-line tool for calculating SHA-256 hashes of loca
 4. Enter `exit` to quit the program.
    # 文件哈希验证器
 
-一个离线、本地运行的简易 macOS 命令行工具，用于计算本地文件的 SHA-256 哈希值。
+一个离线、本地运行的简易 命令行工具，用于计算本地文件的 SHA-256 哈希值。
 
 ## 功能
 
